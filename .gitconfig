@@ -1,0 +1,6 @@
+[user]
+	name = Yeva Berisha
+	email = yevaberisha82@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
